@@ -61,7 +61,7 @@ input, select, textarea { font: inherit; color: inherit; }
 .icon-btn { background: var(--card); border: 1px solid var(--border); border-radius: 10px; min-width: 48px; min-height: 48px; font-size: 1.1rem; }
 
 /* Barra inferior */
-.fab-bar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; align-items: flex-end; gap: 14px; padding: 8px 14px calc(10px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 70%, transparent); z-index: 40; }
+.fab-bar { display: flex; justify-content: center; align-items: flex-end; gap: 14px; padding: 8px 14px calc(10px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 70%, transparent); z-index: 40; }
 .fab { width: 84px; height: 84px; border-radius: 50%; background: var(--accent); color: #fff; font-size: .72rem; font-weight: 800; box-shadow: 0 6px 20px rgba(91,33,182,.45); display: grid; place-items: center; line-height: 1.1; }
 .fab span { font-size: 1.9rem; }
 .fab-side { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 18px; padding: 12px 16px; font-weight: 700; display: grid; place-items: center; min-height: 64px; box-shadow: var(--shadow); }
